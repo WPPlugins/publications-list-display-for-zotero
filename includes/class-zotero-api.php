@@ -60,6 +60,8 @@ class Zotero_API {
 			),
 		);
 		if ( ! empty( $args['api_key'] ) ) {
+			// Keep this custom credential on the configured Zotero endpoint.
+			$request_args['redirection']               = 0;
 			$request_args['headers']['Zotero-API-Key'] = trim( $args['api_key'] );
 		}
 

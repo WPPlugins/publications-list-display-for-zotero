@@ -320,6 +320,7 @@ store( 'zotero-display', {
 		authorKeydown: withSyncEvent( function ( event ) {
 			const context = getContext();
 			if ( event.key === 'Escape' ) {
+				++context.authorRequestId;
 				context.authorOpen = false;
 				return;
 			}
